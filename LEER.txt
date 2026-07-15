@@ -1,1 +1,3 @@
-En caso de falla al iniciar, agregar esta carpeta en /Assets
+En caso de falla al iniciar, agregar esta carpeta en /Assets (o en Builds si se requiere).
+
+Esto error surgió por un cambio errado en la ubicación del archivo intro.mp4
